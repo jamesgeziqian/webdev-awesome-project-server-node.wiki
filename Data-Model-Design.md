@@ -1,2 +1,3 @@
 Data model design
-![](https://www.lucidchart.com/invitations/accept/4dce32b0-4983-4b4c-8326-cbdb60519166)
+![UML diagram](https://drive.google.com/open?id=1pCCrH8xcS46Q1f_shVZEc_DqSVtDYZj8)
+[Link for the UML diagram](https://drive.google.com/open?id=1pCCrH8xcS46Q1f_shVZEc_DqSVtDYZj8)
