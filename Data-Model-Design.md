@@ -1,2 +1,2 @@
 Data model design
-/Users/guoguo/Downloads/project final web-2.jpeg
+![](https://www.lucidchart.com/invitations/accept/4dce32b0-4983-4b4c-8326-cbdb60519166)
